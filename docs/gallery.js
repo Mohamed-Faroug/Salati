@@ -11,7 +11,7 @@ let current = 0
 function show(index) {
   current = (index + slides.length) % slides.length
   const [name,color,ar,en] = slides[current]
-  stage.querySelector('img').src = 'media/' + name + '.png'
+  stage.querySelector('img').src = (document.documentElement.lang === 'en' ? 'media/en/' : 'media/') + name + '.png'
   stage.style.backgroundColor = color
   stage.querySelector('span').textContent = document.documentElement.lang === 'ar' ? ar : en
 }
