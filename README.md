@@ -1,5 +1,8 @@
 # Salati · صلاتي
 
+[صلاتي](https://mohamed-faroug.github.io/Salati/) · [English site](https://mohamed-faroug.github.io/Salati/en.html) · [Android preview and media kit](https://github.com/Mohamed-Faroug/Salati/releases/tag/v1.3-preview)
+
+
 <img src="app/src/main/res/drawable-nodpi/mascot.webp" alt="Salati secretary bird" width="120" align="right">
 
 **An offline Android prayer tracker in Arabic and English.** Track five daily prayers, check upcoming times, and review consistency through calendar heatmaps and charts. No account is required.

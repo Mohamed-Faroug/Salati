@@ -19,3 +19,5 @@ signing.properties
 google-services.json
 *.iml
 .DS_Store
+!docs/media/*.png
+!play-release/**/*.png
