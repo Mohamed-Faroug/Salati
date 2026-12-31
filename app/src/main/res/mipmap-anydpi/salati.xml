@@ -1,0 +1,9 @@
+<adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android">
+    <background android:drawable="@color/salati_peach"/>
+    <foreground>
+        <inset android:drawable="@drawable/mascot" android:inset="19%"/>
+    </foreground>
+    <monochrome>
+        <inset android:drawable="@drawable/mascot" android:inset="19%"/>
+    </monochrome>
+</adaptive-icon>
